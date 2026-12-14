@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#101820">
+<title>俺のワールド</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game">
+  <canvas id="world" aria-label="ゲーム画面"></canvas>
+  <section id="hud">
+    <div class="brand"><span class="dot"></span> ORE NO WORLD <small>WORLD 01</small></div>
+    <div class="stats"><span id="coords">X 0 / Z 0</span><span id="mode">探索モード</span></div>
+    <div class="help">WASD / 矢印キー：移動　｜　E：ブロック設置　｜　Q：ブロック回収　｜　1〜4：素材変更　｜　P：セーブ</div>
+    <div class="hotbar" id="hotbar">
+      <div class="slot selected" data-slot="0"><b>1</b><span class="swatch grass"></span><small>草</small></div>
+      <div class="slot" data-slot="1"><b>2</b><span class="swatch soil"></span><small>土</small></div>
+      <div class="slot" data-slot="2"><b>3</b><span class="swatch stone"></span><small>石</small></div>
+      <div class="slot" data-slot="3"><b>4</b><span class="swatch wood"></span><small>木</small></div>
+    </div>
+    <div id="toast" role="status">自分だけの世界を作ろう。</div>
+  </section>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
